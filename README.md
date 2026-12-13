@@ -1,3 +1,7 @@
+# jni-demo
+
+A simple app that demonstrates communicating between C/C++ native code and Kotlin code using Java Native Interface, CMake.
+
 Build executable libraries for Android:
 
 ```cmd
